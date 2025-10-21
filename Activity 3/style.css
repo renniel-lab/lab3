@@ -1,0 +1,32 @@
+body {
+    background-color: bisque;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1, p {
+    text-align: center;
+}
+
+button {
+    background-color: aliceblue;
+    font-size: 25px;
+    margin: auto;
+    color: black;
+    text-align: center;
+    border-radius: 20px;
+    display: flex;
+   
+}
+button:hover {
+    background-color: black;
+    color: aliceblue;
+}
+
+.Dark-Mode {
+    background-color: black;
+    color: white;
+}
+
+
+.image {
+    text-align: center;
+}
